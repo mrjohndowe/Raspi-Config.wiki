@@ -8,3 +8,4 @@
     - Debian
 - Bash
     - [Arrays](linux/bash/arrays.md)
+    - [List Commands](linux/list_cmds.md)
