@@ -17,16 +17,18 @@
 ```ini
     [Unit]
     Description=ROT13 demo service
-    After=network.target
+    After=network.target  # Optional: specify dependencies, e.g., network
     StartLimitIntervalSec=0
     [Service]
     Type=simple
-    Restart=always
+    Restart=always # How the service should restart on failure
     RestartSec=1
-    User=centos
-    ExecStart=/usr/bin/env php /path/to/server.php
+    User=your_username # Optional: run as a specific user
+    Group=your_groupname # Optional: run as a specific group
+    ExecStart=/path/to/your/executable_or_script # Command to execute
+    Environment=VAR_NAME=var_value # Optional: set environment variables
 
     [Install]
-    WantedBy=multi-user.target
+    WantedBy=multi-user.target # Specifies when the service should be started (e.g., at boot)
 ```
 >
